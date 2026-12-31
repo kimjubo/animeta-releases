@@ -19,7 +19,7 @@ PKG_CONFIG_LIBDIR="$w/out/lib/pkgconfig" ./configure --arch=x86_64 --target-os=m
   --disable-everything --disable-autodetect --disable-doc --disable-debug --disable-network --disable-ffplay --disable-ffprobe --enable-small \
   --enable-gpl --enable-libx264 --enable-ffnvcodec --enable-nvenc --enable-w32threads \
   --enable-encoder=libx264,h264_nvenc,aac --enable-decoder=rawvideo,pcm_s16le,pcm_f32le,wrapped_avframe --enable-parser=h264 \
-  --enable-demuxer=rawvideo,wav --enable-muxer=mp4,null --enable-protocol=file,pipe --enable-indev=lavfi \
+  --enable-demuxer=rawvideo,wav --enable-muxer=mp4,null --enable-protocol=file,pipe,fd --enable-indev=lavfi \
   --enable-filter=color,scale,format,null,aresample,aformat,anull --enable-bsf=h264_metadata,extract_extradata,aac_adtstoasc \
   --extra-ldflags="-static -Wl,--no-insert-timestamp" --extra-version=animeta
 make -s -j"$(nproc)" ffmpeg.exe
